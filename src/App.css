@@ -1,0 +1,56 @@
+.landing {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  gap: 24px;
+}
+
+.logo {
+  width: 120px;
+  height: auto;
+}
+
+.title {
+  font-size: 56px;
+  font-weight: 700;
+  color: var(--text-h);
+  margin: 0;
+  letter-spacing: -1.68px;
+  text-transform: uppercase;
+}
+
+.download-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 32px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #fff;
+  background: var(--accent);
+  border: none;
+  border-radius: 12px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.download-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 24px rgba(170, 59, 255, 0.4);
+}
+
+@media (max-width: 1024px) {
+  .title {
+    font-size: 36px;
+  }
+  .logo {
+    width: 100px;
+  }
+  .download-btn {
+    font-size: 16px;
+    padding: 12px 24px;
+  }
+}
